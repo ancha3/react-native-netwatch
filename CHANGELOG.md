@@ -1,4 +1,9 @@
-# Changelog (Current version: 1.2.8)
+# Changelog (Current version: 1.3.18)
+
+### Version 1.3.18
+
+News
+- Replace the deep import of React Native's internal `XHRInterceptor` (removed in RN 0.88) with Netwatch's own `src/Core/XHRInterceptor.ts`, which wraps `XMLHttpRequest.prototype` directly and chains to whatever `open`/`send`/`setRequestHeader` were already installed, so it can coexist with other XHR-based tools (Reactotron, Instabug, React Native's element inspector, ...)
 
 ### Version 1.2.8
 

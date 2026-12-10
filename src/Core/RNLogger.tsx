@@ -1,5 +1,4 @@
-// @ts-ignore
-import XHRInterceptor from 'react-native/Libraries/Network/XHRInterceptor';
+import XHRInterceptor from './XHRInterceptor';
 import { RequestMethod, RNLoggerOptions } from '../types';
 import { RNRequest } from './Objects/RNRequest';
 import { getResponseBody, getRequestBody } from './Objects/RNRequest';
