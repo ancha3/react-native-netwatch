@@ -1,4 +1,10 @@
-# Changelog (Current version: 1.3.18)
+# Changelog (Current version: 1.3.19)
+
+### Version 1.3.19
+
+News
+- Fix [CVE-2023-30533](https://nvd.nist.gov/vuln/detail/CVE-2023-30533) (upstream issue [#223](https://github.com/odemolliens/react-native-netwatch/issues/223)) by upgrading SheetJS `xlsx` from the vulnerable npm release 0.18.x to 0.20.3 from the official SheetJS CDN
+- Import `NetInfoState` from `@react-native-community/netinfo` instead of its private `src/internal/types` path
 
 ### Version 1.3.18
 
